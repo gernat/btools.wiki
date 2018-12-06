@@ -1,7 +1,7 @@
 ### Getting started
 
 * [Setup](https://github.com/gernat/btools/wiki/Setup)
-* Use
+* [Usage](https://github.com/gernat/btools/wiki/Usage)
 * File formats
 
 ### Tutorial
