@@ -6,4 +6,4 @@ For example, if your printer has a resolution of 800 dpi and you use a `square.s
 java -jar bcode_maker.jar square.side.length=5 padding=2 bcode.file=bcodes.png
 ```
 
-This will create an image named bcodes.png. Printing this image will result in a sheet of bCodes, which can be cut out and attached to bees, ants, or other small insects.
+This will create an image named [bcodes.png](bcodes.png). Printing this image will result in a sheet of bCodes, which can be cut out and attached to bees, ants, or other small insects.
