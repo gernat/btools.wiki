@@ -1,6 +1,6 @@
 ### Getting started
 
-* Setup
+* [Setup](https://github.com/gernat/btools/wiki/Setup)
 * Use
 * File formats
 
