@@ -1,4 +1,3 @@
-# File formats
 ## Converter
 Converted bCode detections are stored as comma-separated text files without a header. Each line describes one detection and provides the following information:
 
