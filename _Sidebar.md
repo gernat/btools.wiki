@@ -13,4 +13,4 @@
 ### Miscellaneous 
 
 * [Citing bTools](https://github.com/gernat/btools/wiki/Citing-bTools)
-* Acknowledgements
+* [Funding](https://github.com/gernat/btools/wiki/Funding)
