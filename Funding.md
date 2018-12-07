@@ -1,0 +1,1 @@
+bTools is based upon work supported by the U.S. National Science Foundation under grant No. BCS-1246920, a grant from the Christopher Family Foundation, the National Academies Keck Futures Initiative grant NAKFI CB4, and the U.S. National Institutes of Health grant R01GM117467.
