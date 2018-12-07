@@ -12,5 +12,5 @@
 
 ### Miscellaneous 
 
-* Citing bTools
+* [Citing bTools](https://github.com/gernat/btools/wiki/Citing-bTools)
 * Acknowledgements
