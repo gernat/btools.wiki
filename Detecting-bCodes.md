@@ -12,4 +12,4 @@ Before examining bCode detection results or processing them with another program
 java -jar converter.jar raw.bCode.file=detected_bcodes.txt human.readable.file=converted_bcode_detections.txt
 ```
 
-Converting detection results will produce a file named `converted_bcode_detections.txt` in the format described here.
+Converting detection results will produce a file named `converted_bcode_detections.txt` in the format described [here](https://github.com/gernat/btools/wiki/File-formats#Converter).
