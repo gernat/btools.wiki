@@ -1,4 +1,4 @@
-To prepare for detecting trophallaxis, you need to index the bCode detection results, which we obtained in the [previous tutorial](https://github.com/gernat/btools/wiki/Detecting-bCodes). If your operating system uses a single character to signify the end of a line of text (e.g. Linux), you can do this by running
+To prepare for detecting trophallaxis in the [example image](2013-07-18-13-57-25-600.jpg), you need to index the bCode detection results that we obtained in the [previous tutorial](https://github.com/gernat/btools/wiki/Detecting-bCodes). If your operating system uses a single character to signify the end of a line of text (e.g. Linux), you can do this by running
 
 ```shell
 java -jar indexer.jar eol.byte.count=1 file=detected_bcodes.txt
