@@ -18,4 +18,4 @@ image.filename=2013-07-18-13-57-25-600.jpg filtered.data.file=detected_bcodes.tx
 trophallaxis.file=trophallaxis_contacts.txt
 ```
 
-This will result in a file named [`trophallaxis_contacts.txt`](trophallaxis_contacts.txt) that describes all detected instances of trophallaxis (how the parameter values for this command line were obtained is described in the Supplementary Methods of [this paper](https://www.pnas.org/content/115/7/1433)).
+This will result in a file named [`trophallaxis_contacts.txt`](trophallaxis_contacts.txt) that describes all detected instances of trophallaxis (how the parameter values for this command line were obtained is described in the Supplementary Methods of [this paper](https://doi.org/10.1073/pnas.1713568115)).
