@@ -1,4 +1,4 @@
-Lets begin by downloading an example image that shows a lot of bees with a bCode attached to their thorax inside an observation hive. To detect bCodes in this image at 8 equally spaced intensity thresholds between 40 and 110, and to only report a detected bCode if at least 85% of its template (excluding the border) are preserved, run
+Lets begin by downloading an [example image](2013-07-18-13-57-25-600.jpg) that shows a lot of bees with a bCode attached to their thorax inside an observation hive. To detect bCodes in this image at 8 equally spaced intensity thresholds between 40 and 110, and to only report a detected bCode if at least 85% of its template (excluding the border) are preserved, run
 
 ```shell
 java -jar bcode_detector.jar min.intensity.threshold=40 max.intensity.threshold=110 intensity.step.size=10<br/> min.template.conservation=0.85 conserve.margin=0 image.filename=2013-07-18-13-57-25-600.jpg<br/> detected.bCodes.filename=detected_bcodes.txt<br/>
