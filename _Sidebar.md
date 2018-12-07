@@ -7,7 +7,7 @@
 ### Tutorial
 
 * [Making printable bCodes](https://github.com/gernat/btools/wiki/Making-printable-bCodes)
-* Detecting bCodes
+* [Detecting bCodes](https://github.com/gernat/btools/wiki/Detecting-bCodes)
 * Detecting Trophallaxis
 
 ### Miscellaneous 
