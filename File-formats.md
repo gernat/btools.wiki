@@ -1,3 +1,18 @@
+## bCode detector
+Raw bCode detections are stored as comma-separated text files without a header. Each line describes one detection and provides the following information:
+
+1. image timestamp
+1. top-left fixed pattern, x-coordinate
+1. top-left fixed pattern, y-coordinate
+1. top-right fixed pattern, x-coordinate
+1. top-right fixed pattern, y-coordinate
+1. bottom-left fixed pattern, x-coordinate
+1. bottom-left fixed pattern, y-coordinate
+1. ID of bee
+1. a mysterious number
+
+Begin and end times are [Unix time](https://en.wikipedia.org/wiki/Unix_time) with millisecond precision.
+
 ## Converter
 Converted bCode detections are stored as comma-separated text files without a header. Each line describes one detection and provides the following information:
 
