@@ -1,5 +1,5 @@
 ## bCode detector
-Raw bCode detections are stored as comma-separated text files without a header. Each line describes one detection and provides the following information:
+Raw bCode detections, which can be converted to [a more useful format](https://github.com/gernat/btools/wiki/File-formats#Converter), are stored as comma-separated text files without a header. Each line describes one detection and provides the following information:
 
 1. image timestamp
 1. top-left fixed pattern, x-coordinate
