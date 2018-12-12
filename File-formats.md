@@ -11,7 +11,7 @@ Raw bCode detections are stored as comma-separated text files without a header. 
 1. ID of bee
 1. a mysterious number
 
-Begin and end times are [Unix time](https://en.wikipedia.org/wiki/Unix_time) with millisecond precision.
+The timestamp format is [Unix time](https://en.wikipedia.org/wiki/Unix_time) with millisecond precision.
 
 ## Converter
 Converted bCode detections are stored as comma-separated text files without a header. Each line describes one detection and provides the following information:
@@ -23,7 +23,7 @@ Converted bCode detections are stored as comma-separated text files without a he
 1. orientation vector, y-component
 1. ID of bee
 
-Begin and end times are [Unix time](https://en.wikipedia.org/wiki/Unix_time) with millisecond precision.
+The timestamp format is [Unix time](https://en.wikipedia.org/wiki/Unix_time) with millisecond precision.
 
 ## Trophallaxis detector
 Trophallaxis detections are stored as as comma-separated text files without a header. Each line describes one detection and provides the following information:
