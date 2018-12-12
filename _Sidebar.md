@@ -6,6 +6,7 @@
 
 ### Tutorial
 
+* [Preamble](https://github.com/gernat/btools/wiki/Preamble)
 * [Making printable bCodes](https://github.com/gernat/btools/wiki/Making-printable-bCodes)
 * [Detecting bCodes](https://github.com/gernat/btools/wiki/Detecting-bCodes)
 * [Detecting trophallaxis](https://github.com/gernat/btools/wiki/Detecting-trophallaxis)
