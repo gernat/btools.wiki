@@ -4,7 +4,7 @@ To prepare for detecting trophallaxis in the [example image](2013-07-18-13-57-25
 java -jar indexer.jar eol.byte.count=1 file=detected_bcodes.txt
 ```
 
-This will create an index file named [`detected_bCodes.idx`](detected_bCodes.idx). Indexing makes the most sense if bCode detection results of multiple images are stored in the same file, but it is also necessary for files containing the detection result of a single image.
+This will create an index file named [`detected_bcodes.idx`](detected_bcodes.idx). Indexing makes the most sense if bCode detection results of multiple images are stored in the same file, but it is also necessary for files containing the detection result of a single image.
 
 We can now leverage the bCode detection results to predict which bees in the example image from the [previous tutorial](https://github.com/gernat/btools/wiki/Detecting-bCodes) are engaged in trophallaxis
 
