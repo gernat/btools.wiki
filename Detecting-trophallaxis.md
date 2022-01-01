@@ -1,7 +1,7 @@
-To prepare for detecting trophallaxis in the [example image](2013-07-18-13-57-25-600.jpg), you need to index the bCode detection results that we obtained in the [previous tutorial](https://github.com/gernat/btools/wiki/Detecting-bCodes). If your operating system uses a single character to signify the end of a line of text (e.g. Linux), you can do this by running
+To prepare for detecting trophallaxis in the [example image](2013-07-18-13-57-25-600.jpg), you need to index the bCode detection results that we obtained in the [previous tutorial](https://github.com/gernat/btools/wiki/Detecting-bCodes). You can do this by running
 
 ```shell
-java -jar indexer.jar eol.byte.count=1 file=detected_bcodes.txt
+java -jar indexer.jar file=detected_bcodes.txt
 ```
 
 This will create an index file named [`detected_bcodes.idx`](detected_bcodes.idx). Indexing makes the most sense if bCode detection results of multiple images are stored in the same file, but it is also necessary for files containing the detection result of a single image.
