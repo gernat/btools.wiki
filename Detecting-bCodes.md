@@ -25,7 +25,7 @@ This will result in a file named [`2018-08-03-09-03-18-039.txt`](2018-08-03-09-0
 ## Hints
 To process more than one image or video file, create a plain text file that lists one image or video file on each line and use this file as the `input.file`.
 
-Before examining bCode detection results or processing them with another program, you should probably convert them to a more convenient format (not required for this tutorial):
+Before examining bCode detection results or processing them with another program, you should probably convert them to a more convenient format. For example, to convert the file that contains the bCodes detected in the [example image](2013-07-18-13-57-25-600.jpg), run
 
 ```shell
 java -jar converter.jar raw.bCode.file=2013-07-18-13-57-25-600.txt \
