@@ -1,5 +1,5 @@
 ## bCode detector
-Raw bCode detections, which can be converted to [a more useful format](https://github.com/gernat/btools/wiki/File-formats#Converter), are stored as comma-separated text files without a header. Each line describes one detection and provides the following information:
+Raw bCode detections, which can be converted to [a more useful format](https://github.com/gernat/btools/wiki/File-formats#Converter), are stored as a comma-separated text file without a header. Each line describes one detection and provides the following information:
 
 1. image timestamp
 1. top-left fixed pattern, x-coordinate
@@ -14,7 +14,7 @@ Raw bCode detections, which can be converted to [a more useful format](https://g
 The timestamp format is [Unix time](https://en.wikipedia.org/wiki/Unix_time) with millisecond precision.
 
 ## Converter
-Converted bCode detections are stored as comma-separated text files without a header. Each line describes one detection and provides the following information:
+Converted bCode detections are stored as a comma-separated text file without a header. Each line describes one detection and provides the following information:
 
 1. image timestamp
 1. x-coordinate
@@ -25,8 +25,17 @@ Converted bCode detections are stored as comma-separated text files without a he
 
 The timestamp format is [Unix time](https://en.wikipedia.org/wiki/Unix_time) with millisecond precision.
 
+## Movement detector
+Movement is stored as a comma-separated text file without a header. Each line describes one movement and provides the following information:
+
+1. image timestamp
+1. ID of bee
+1. distance moved in mm
+
+The timestamp format is [Unix time](https://en.wikipedia.org/wiki/Unix_time) with millisecond precision.
+
 ## Trophallaxis detector
-Trophallaxis detections are stored as as comma-separated text files without a header. Each line describes one detection and provides the following information:
+Trophallaxis detections are stored as as a comma-separated text file without a header. Each line describes one detection and provides the following information:
 
 1. image timestamp
 1. ID of bee 1
