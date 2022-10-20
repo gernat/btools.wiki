@@ -31,6 +31,7 @@ Movement is stored as a comma-separated text file without a header. Each line de
 1. image timestamp
 1. ID of bee
 1. distance moved in mm
+1. angular displacement around bCode center in radians
 
 The timestamp format is [Unix time](https://en.wikipedia.org/wiki/Unix_time) with millisecond precision.
 
