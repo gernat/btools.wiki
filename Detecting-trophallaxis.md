@@ -6,7 +6,7 @@ java -jar indexer.jar file=2013-07-18-13-57-25-600.txt
 
 This will create an index file named [`2013-07-18-13-57-25-600.idx`](2013-07-18-13-57-25-600.idx). 
 
-We can now leverage the bCode detection results to predict which bees in the example image from the [previous tutorial](https://github.com/gernat/btools/wiki/Detecting-bCodes) are engaged in trophallaxis
+We can now leverage the bCode detection results to predict which bees are engaged in trophallaxis
 
 ```shell
 java -jar trophallaxis_detector.jar distance.label.head=60 geometry.min.distance=61 \
