@@ -23,7 +23,7 @@ frame.rate=10 input.file=2018-08-03-09-03-18-039.mp4
 This will result in a file named [`2018-08-03-09-03-18-039.txt`](2018-08-03-09-03-18-039.txt) that contains the raw bCode detection results in the same format as for images. Note that each video frame in which a bCode was detected is identified with a unique timestamp.
 
 ## Hints
-To process more than one image or video file, create a plain text file that lists one image or video file on each line and use this file as the `input.file`.
+To process more than one image or video file, create a plain text file that lists one image or video file on each line and use this file as the `input.file`. For example, [this plain text file](input_file.txt) tells the bCode detector to first process the example image and then the example video.
 
 Before examining bCode detection results or processing them with another program, you should probably convert them to a more convenient format. For example, to convert the file that contains the bCodes detected in the [example image](2013-07-18-13-57-25-600.jpg), run
 
