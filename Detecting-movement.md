@@ -13,7 +13,7 @@ results in a file named [`movements.txt`](movements.txt) that lists all movement
 
 You have probably noticed that in addition to the movement thresholds, the movement detector also needs to know at what frequency the individuals were monitored (10 frames per second) and how much real-world space a pixel in the video represents (0.034 mm). 
 
-## Detecting small movements
+## Detecting only small movements
 Sometimes we want to know when an individual didn’t move much, as such time periods can correspond to interesting behaviors such as self-grooming, sleep, or trophallaxis. Small movements can be detected by setting the movement detector’s `max.linear.displacement` and `max.angular.displacement` parameters like so
 
 ```shell
