@@ -1,5 +1,5 @@
 ## In images
-Lets begin by downloading an [example image](2013-07-18-13-57-25-600.jpg) that shows a lot of bees with a bCode attached to their thorax. The bCodes in this image are fairly small and are therefore difficult to detect. To improve the detection rate, we will use the `scaling.factor` parameter to magnify the image and the `sharpening.sigma` and `sharpening.amount` parameters to sharpen it. To detect bCodes in the magnified and sharpened image at 8 equally spaced intensity thresholds between 40 and 110, and to only report a detected bCode if at least 85% of its template (excluding the border) are preserved, run
+Lets begin by downloading an [example image](2013-07-18-13-57-25-600.jpg) that shows a lot of bees with a bCode attached to their thorax. The bCodes in this image are fairly small and are therefore difficult to detect. To improve their detection rate, we will use the `scaling.factor` parameter to magnify the image and the `sharpening.sigma` and `sharpening.amount` parameters to sharpen it. To detect bCodes in the magnified and sharpened image at 8 equally spaced intensity thresholds between 40 and 110, and to only report a detected bCode if at least 85% of its template (excluding the border) are preserved, run
 
 ```shell
 java -jar bcode_detector.jar scaling.factor=1.2 sharpening.sigma=1.6 \
