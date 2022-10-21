@@ -9,7 +9,7 @@
 * [Preamble](https://github.com/gernat/btools/wiki/Preamble)
 * [Making printable bCodes](https://github.com/gernat/btools/wiki/Making-printable-bCodes)
 * [Detecting bCodes](https://github.com/gernat/btools/wiki/Detecting-bCodes)
-* [Detecting movement](https://github.com/gernat/btools/wiki/Detecting-movement)
+* [Detecting movement (or lack thereof)](https://github.com/gernat/btools/wiki/Detecting-movement)
 * [Detecting trophallaxis](https://github.com/gernat/btools/wiki/Detecting-trophallaxis)
 
 ### Miscellaneous 
