@@ -1,7 +1,12 @@
-## bCode detector
-Raw bCode detections, which can be converted to [a more useful format](https://github.com/gernat/btools/wiki/File-formats#Converter), are stored as a comma-separated text file without a header. Each line describes one detection and provides the following information:
+## General notes
+Detections are stored as a [comma-separated values file](https://en.wikipedia.org/wiki/Comma-separated_values), i.e. a delimited text file that uses a comma to separate values. Each line corresponds to one detection. There is no header.
 
-1. image timestamp
+Time fields use the [Unix time format](https://en.wikipedia.org/wiki/Unix_time) with millisecond precision.
+
+## bCode detector
+Each line describes one raw bCode detection and consists of the following fields:
+
+1. time of detection
 1. top-left fixed pattern, x-coordinate
 1. top-left fixed pattern, y-coordinate
 1. top-right fixed pattern, x-coordinate
@@ -11,35 +16,37 @@ Raw bCode detections, which can be converted to [a more useful format](https://g
 1. ID of individual
 1. a mysterious number
 
-The timestamp format is [Unix time](https://en.wikipedia.org/wiki/Unix_time) with millisecond precision.
+Raw bCode detections can be converted to [a more useful format](https://github.com/gernat/btools/wiki/File-formats#Converter).
 
 ## Converter
-Converted bCode detections are stored as a comma-separated text file without a header. Each line describes one detection and provides the following information:
+Each line describes one human-readable bCode detection and consists of the following fields:
 
-1. image timestamp
+1. time of detection
 1. x-coordinate
 1. y-coordinate
 1. orientation vector, x-component
 1. orientation vector, y-component
 1. ID of individual
 
-The timestamp format is [Unix time](https://en.wikipedia.org/wiki/Unix_time) with millisecond precision.
-
 ## Movement detector
-Movement is stored as a comma-separated text file without a header. Each line describes one movement and provides the following information:
+Each line describes one movement and consists of the following fields:
 
-1. image timestamp
+1. time of detection
 1. ID of individual
 1. distance moved in mm
 1. rotation around bCode center in radians
 
-The timestamp format is [Unix time](https://en.wikipedia.org/wiki/Unix_time) with millisecond precision.
-
 ## Trophallaxis detector
-Trophallaxis detections are stored as as a comma-separated text file without a header. Each line describes one detection and provides the following information:
+Each line describes one trophallaxis detections and consists of the following fields:
 
-1. image timestamp
+1. time of detection
 1. ID of individual 1
 1. ID of individual 2
 
-Begin and end times are [Unix time](https://en.wikipedia.org/wiki/Unix_time) with millisecond precision.
+## Flight activity detector
+Each line describes one entrance event and consists of the following fields:
+
+1. begin time 
+1. end time 
+1. ID of individual
+1. type of event
