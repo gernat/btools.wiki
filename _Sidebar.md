@@ -11,6 +11,8 @@
 * [Detecting bCodes](https://github.com/gernat/btools/wiki/Detecting-bCodes)
 * [Detecting movement](https://github.com/gernat/btools/wiki/Detecting-movement)
 * [Detecting trophallaxis](https://github.com/gernat/btools/wiki/Detecting-trophallaxis)
+* [Making a flight activity monitor](https://github.com/gernat/btools/wiki/Making-a-flight-activity-monitor)
+* [Detecting flight activity](https://github.com/gernat/btools/wiki/Detecting-flight-activity)
 
 ### Miscellaneous 
 
