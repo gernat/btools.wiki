@@ -1,4 +1,4 @@
-The movement detector reports the distance a bCode moved between successive images or video frames, and how much it rotated around its center. It works by processing bCode detection files and applying certain thresholds.
+The `movement_detector.jar` program reports the distance a bCode moved between successive images or video frames, and how much it rotated around its center. It works by processing bCode detection files and applying certain thresholds.
 
 ## Detecting locomotion
 Individuals may make small movements that are unrelated to them moving from one place to another. For example, a bee that grooms herself moves even though she’s going nowhere. The movement detector has two parameters, `min.linear.displacement` and `min.angular.displacement`, that allow it to filter out these small movements and to thus focus on movements that are likely due to actual locomotion. For example, the command
@@ -24,5 +24,5 @@ max.angular.displacement=30 movement.file=movements.txt
 
 This tells the movement detector to only report movements during which the bee in the [example video](2018-08-03-09-03-18-039.mp4) covered a distance of less than 1 mm and turned by at most 30 degrees. Since the bee always moved faster than that, the output file will empty.
 
-## Hints
+## Hint
 If you neither specify the `min.linear.displacement` and `min.angular.displacement` parameters nor the `max.linear.displacement` and `max.angular.displacement` parameters, the movement detector will report all movements.
