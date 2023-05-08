@@ -7,7 +7,7 @@
 ### Tutorial
 
 * [Preamble](https://github.com/gernat/btools/wiki/Preamble)
-* [Making printable bCodes](https://github.com/gernat/btools/wiki/Making-printable-bCodes)
+* [Making bCodes](https://github.com/gernat/btools/wiki/Making-bCodes)
 * [Detecting bCodes](https://github.com/gernat/btools/wiki/Detecting-bCodes)
 * [Detecting movement](https://github.com/gernat/btools/wiki/Detecting-movement)
 * [Detecting trophallaxis](https://github.com/gernat/btools/wiki/Detecting-trophallaxis)
