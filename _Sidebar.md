@@ -12,8 +12,8 @@
 ### Detecting things
 * [bCodes](Detecting-bCodes)
 * [Movement](Detecting-movement)
-* [Trophallaxis](Detecting-trophallaxis)
 * [Flight activity](Detecting-flight-activity)
+* [Trophallaxis](Detecting-trophallaxis)
 
 ### Miscellaneous 
 
