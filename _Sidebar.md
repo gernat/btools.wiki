@@ -7,15 +7,15 @@
 ### Making things
 
 * [Preamble](Preamble)
-* [Making bCodes](Making-bCodes)
-* [Making an entrance monitor](Making-an-entrance-monitor)
+* [bCodes](Making-bCodes)
+* [Entrance monitor](Making-an-entrance-monitor)
 
-### Detecting behavior
+### Detecting things
 * [Preamble](Preamble)
-* [Detecting bCodes](Detecting-bCodes)
-* [Detecting movement](Detecting-movement)
-* [Detecting trophallaxis](Detecting-trophallaxis)
-* [Detecting flight activity](Detecting-flight-activity)
+* [bCodes](Detecting-bCodes)
+* [Movement](Detecting-movement)
+* [Trophallaxis](Detecting-trophallaxis)
+* [Flight activity](Detecting-flight-activity)
 
 ### Miscellaneous 
 
