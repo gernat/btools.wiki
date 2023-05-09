@@ -9,7 +9,7 @@ frame.rate=10 mm.per.pixel=0.034 min.linear.displacement=4 \
 min.angular.displacement=60 movement.file=movements.txt
 ```
 
-results in a file named [`movements.txt`](movements.txt) that lists all movements during which the bee in the [example video](2018-08-03-09-03-18-039.mp4) from [this tutorial](Detecting-bCodes.md) covered a distance of at least 4 mm or turned by at least 60 degrees. 
+results in a file named [`movements.txt`](movements.txt) in the format described [here](File-formats#movement-detector). This file lists all movements during which the bee in the [example video](2018-08-03-09-03-18-039.mp4) from [this tutorial](Detecting-bCodes) covered a distance of at least 4 mm or turned by at least 60 degrees. 
 
 You have probably noticed that in addition to the movement thresholds, the movement detector also needs to know at what frequency the individuals were monitored (10 frames per second) and how much real-world space a pixel in the video represents (0.034 mm). 
 
