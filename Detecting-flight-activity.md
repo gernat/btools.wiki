@@ -7,4 +7,4 @@ java -jar flight_activity_detector.jar \
 filtered.data.file=2018-08-03-09-03-18-039.txt frame.rate=10 \
 entrance.events.file=entrance_events.txt
 ```
-This will result in a file named `entrance_events.txt` in the format described [here](File-formats#flight-activity-detector). Since the video showed only one bee exiting the hive, this  file consists of a single line. For videos showing multiple bees passing through, there would be one line for each of these events. 
+This will result in a file named [`entrance_events.txt`](entrance_events.txt) in the format described [here](File-formats#flight-activity-detector). Since the video showed only one bee exiting the hive, this  file consists of a single line. For videos showing multiple bees passing through, there would be one line for each of these events. 
