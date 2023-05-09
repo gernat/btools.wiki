@@ -11,7 +11,7 @@ input.file=2013-07-18-13-57-25-600.jpg
 This will result in a file named [`2013-07-18-13-57-25-600.txt`](2013-07-18-13-57-25-600.txt) that contains the raw bCode detection results in the format described [here](https://github.com/gernat/btools/wiki/File-formats#bcode-detector). 
 
 ## In videos
-Detecting bCodes in a video is very similar to detecting bCodes in an image. The main difference is that in addition to the parameters we have used for the image, the frame rate of the video needs to be specified with the `frame.rate` parameter. To detect all bCodes in this [example video](2018-08-03-09-03-18-039.mp4), which shows a bee passing through a simple maze, run
+Detecting bCodes in a video is very similar to detecting bCodes in an image. The main difference is that in addition to the parameters we have used for the image, the frame rate of the video needs to be specified with the `frame.rate` parameter. To detect all bCodes in this [example video](2018-08-03-09-03-18-039.mp4), which shows a bee passing through an [entrance monitor](Making-an-entrance-monitor), run
 
 ```shell
 java -jar bcode_detector.jar scaling.factor=0.8 sharpening.sigma=1.4 \
