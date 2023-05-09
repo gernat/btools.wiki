@@ -1,23 +1,23 @@
 ### Getting started
 
-* [Setup](https://github.com/gernat/btools/wiki/Setup)
-* [Usage](https://github.com/gernat/btools/wiki/Usage)
-* [File formats](https://github.com/gernat/btools/wiki/File-formats)
+* [Setup](Setup)
+* [Usage](Usage)
+* [File formats](File-formats)
 
 ### Making things
 
-* [Preamble](https://github.com/gernat/btools/wiki/Preamble)
-* [Making bCodes](https://github.com/gernat/btools/wiki/Making-bCodes)
-* [Making an entrance monitor](https://github.com/gernat/btools/wiki/Making-an-entrance-monitor)
+* [Preamble](Preamble)
+* [Making bCodes](Making-bCodes)
+* [Making an entrance monitor](Making-an-entrance-monitor)
 
 ### Detecting behavior
-* [Preamble](https://github.com/gernat/btools/wiki/Preamble)
-* [Detecting bCodes](https://github.com/gernat/btools/wiki/Detecting-bCodes)
-* [Detecting movement](https://github.com/gernat/btools/wiki/Detecting-movement)
-* [Detecting trophallaxis](https://github.com/gernat/btools/wiki/Detecting-trophallaxis)
-* [Detecting flight activity](https://github.com/gernat/btools/wiki/Detecting-flight-activity)
+* [Preamble](Preamble)
+* [Detecting bCodes](Detecting-bCodes)
+* [Detecting movement](Detecting-movement)
+* [Detecting trophallaxis](Detecting-trophallaxis)
+* [Detecting flight activity](Detecting-flight-activity)
 
 ### Miscellaneous 
 
-* [Citing bTools](https://github.com/gernat/btools/wiki/Citing-bTools)
-* [Funding](https://github.com/gernat/btools/wiki/Funding)
+* [Citing bTools](Citing-bTools)
+* [Funding](Funding)
