@@ -3,15 +3,13 @@
 * [Setup](Setup)
 * [Usage](Usage)
 * [File formats](File-formats)
+* [Note](Note)
 
 ### Making things
-
-* [Preamble](Preamble)
 * [bCodes](Making-bCodes)
 * [Entrance monitor](Making-an-entrance-monitor)
 
 ### Detecting things
-* [Preamble](Preamble)
 * [bCodes](Detecting-bCodes)
 * [Movement](Detecting-movement)
 * [Trophallaxis](Detecting-trophallaxis)
