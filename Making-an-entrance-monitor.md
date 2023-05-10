@@ -27,7 +27,7 @@ If you don't have access to a 3D printer, you can use an online manufacturing pl
 
 Out of the box, the Raspberry Pi Camera Module v2 cannot form a sharp image of objects that are close to its lens. After verifying that the entrance monitor works, you will therefore need to refocus the camera module. For this it will be helpful to obtain a lens adjustment tool and to [print a small sheet of bCodes](Making-bCodes) that can be placed at bee-height into the entrance monitor base.     
 
-The [bCode detector](Detecting-bCodes) is able to read H.264 streams, but some video players are unable to play them natively. To watch your videos streams, you may therefore need to first convert them to MP4 or some other common container format. Programs like [FFmpeg](https://ffmpeg.org) (powerful, but complex) and [MP4Box](https://gpac.wp.imt.fr) (simple and easy to use) work well for this purpose.  
+The [bCode detector](Detecting-bCodes) is able to read H.264 streams, but some video players are unable to play them natively. To watch your videos streams, you may therefore need to first convert them to MP4 or some other common container format. Programs like FFmpeg (powerful, but complex) and MP4Box (simple and easy to use) work well for this purpose.  
   
 If you want to detect hive exits and returns with the [flight activity detector](Detecting-flight-activity), you will need to use the same video resolution and frame rate as in the example above, as these are what this detector has been trained with. 
 
