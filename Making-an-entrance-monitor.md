@@ -25,7 +25,7 @@ on the command line. This will record a 4 seconds long H.264 video stream named 
 
 ## Hints
 
-If you don't have access to a 3D printer, you can use an online manufacturing platform that offers 3D printing services, such as [Hubs](https://en.wikipedia.org/wiki/Hubs_(company)), to manufacture your enclosure. 
+If you don't have access to a 3D printer, you can use an online manufacturing platform that offers 3D printing services, such as Hubs, to manufacture your enclosure. 
 
 Out of the box, the Raspberry Pi Camera Module v2 cannot form a sharp image of objects that are close to its lens. After verifying that the entrance monitor works, you will therefore need to refocus the camera module. For this it will be helpful to obtain a lens adjustment tool and to [print a small sheet of bCodes](Making-bCodes) that can be placed at bee-height into the entrance monitor base.     
 
