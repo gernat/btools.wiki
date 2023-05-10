@@ -1,7 +1,7 @@
 bTools includes a ZIP archive containing the 3D model of an entrance monitor enclosure (see below). Printing this model on a 3D printer is the first step towards making an entrance monitor. 
 
 ![Entrance monitor enclosure consisting of a base (turquoise), camera holder (blue), and roof (gray)](entrance_monitor.png)  
-We have had good success printing the enclosure on a Formlabs Form 2 printer, using Formlabs Clear Resin. Other printers and translucent materials will also work. However, you may need to slightly adjust the enclosure dimensions, as their resolution and precision might be different.
+We have had good success printing the enclosure on a Formlabs Form 2, using Formlabs Clear Resin. Other printers and translucent materials will also work. However, you may need to slightly adjust the enclosure dimensions, as their resolution and precision might be different.
 
 Once the enclosure has been printed, you can assemble the entrance monitor like so:
 
