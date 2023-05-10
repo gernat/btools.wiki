@@ -1,6 +1,6 @@
 bTools includes a ZIP archive containing the 3D model of an entrance monitor enclosure. Printing this model on a 3D printer is the first step towards making an entrance monitor. We have had good success manufacturing the enclosure by printing it on a Formlabs Form 2 printer, using Formlabs Clear Resin. Other printers and translucent materials will also work. However, you may need to slightly adjust the dimensions of the , as their printing resolution and precision might be different. 
 
-Once the enclosure has been printed, you can assemble the entrance monitor like so
+Once the enclosure has been printed, you can assemble the entrance monitor like so:
 
 * Place a 51 mm x 39 mm x 2 mm glass window into the base of the enclosure.
 * Connect a ribbon cable to a Raspberry Pi Camera Module v2.
@@ -29,6 +29,6 @@ Out of the box, the Raspberry Pi Camera Module v2 cannot form a sharp image of o
 
 The [bCode detector](Detecting-bCodes) is able to read H.264 streams, but some video players are unable to play them natively. To watch your videos streams, you may therefore need to first convert them to MP4 or some other common container format. Programs like [FFmpeg](https://ffmpeg.org) (powerful, but complex) and [MP4Box](https://gpac.wp.imt.fr) (simple and easy to use) work well for this purpose.  
   
-If you want to detect hive exits and returns with the [flight activity detector](Detecting-flight-activity), you will need to use the same video resolution and frame rate as in the example above, as these are what the detector has been trained with. 
+If you want to detect hive exits and returns with the [flight activity detector](Detecting-flight-activity), you will need to use the same video resolution and frame rate as in the example above, as these are what this detector has been trained with. 
 
-The cylindrical connector at the back of the base was designed to fit our hive entrance. If your hive entrance has a different shape, you can either modify it to fit the connector or you can edit the 3D model of the base to fit the connector to your hive entrance.    
+The cylindrical connector at the back of the base was designed to fit our hive entrances. If your hive entrance has a different shape, you can to either modify it or edit the 3D model of the enclosure.    
