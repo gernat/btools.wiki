@@ -9,8 +9,10 @@
 * [bCodes](Making-bCodes)
 * [Entrance monitor](Making-an-entrance-monitor)
 
-### Detecting things
-* [bCodes](Detecting-bCodes)
+### Identifying individuals
+* [With bCodes](Detecting-bCodes)
+
+### Detecting behavior
 * [Movement](Detecting-movement)
 * [Flight activity](Detecting-flight-activity)
 * [Trophallaxis](Detecting-trophallaxis)
