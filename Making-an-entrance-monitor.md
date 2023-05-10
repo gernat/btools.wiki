@@ -1,6 +1,4 @@
-bTools includes a ZIP archive containing the 3D model of an entrance monitor enclosure. Printing this model on a 3D printer is the first step towards making an entrance monitor. We have had good success manufacturing the enclosure by printing it on a Formlabs Form 2 printer, using Formlabs Clear Resin. Other printers and translucent materials will also work. However, you may need to slightly adjust the dimensions of the enclosure, as their printing resolution and precision might be different. 
-
-If you don't have access to a 3D printer, you can use an online manufacturing platform that offers 3D printing services, such as [Hubs](https://en.wikipedia.org/wiki/Hubs_(company)), to manufacture your enclosure. 
+bTools includes a ZIP archive containing the 3D model of an entrance monitor enclosure. Printing this model on a 3D printer is the first step towards making an entrance monitor. We have had good success manufacturing the enclosure by printing it on a Formlabs Form 2 printer, using Formlabs Clear Resin. Other printers and translucent materials will also work. However, you may need to slightly adjust the dimensions of the , as their printing resolution and precision might be different. 
 
 Once the enclosure has been printed, you can assemble the entrance monitor like so
 
@@ -24,6 +22,8 @@ on the command line. This will record a 4 seconds long H.264 video stream named 
 
 
 ## Hints
+
+If you don't have access to a 3D printer, you can use an online manufacturing platform that offers 3D printing services, such as [Hubs](https://en.wikipedia.org/wiki/Hubs_(company)), to manufacture your enclosure. 
 
 Out of the box, the Raspberry Pi Camera Module v2 cannot form a sharp image of objects that are close to its lens. After verifying that the entrance monitor works, you will therefore need to refocus the camera module. For this it will be helpful to obtain a lens adjustment tool and to [print a small sheet of bCodes](Making-bCodes) that can be placed at bee-height into the entrance monitor base.     
 
