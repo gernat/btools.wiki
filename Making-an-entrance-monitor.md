@@ -8,6 +8,7 @@ Once the enclosure has been printed, you can assemble the entrance monitor like 
 * Connect a ribbon cable to a Raspberry Pi Camera Module v2.
 * Screw the camera module into the camera holder of the enclosure, using 4 screws with a 2 mm diameter. 
 * Feed the ribbon cable through the slits in the camera holder.
+* Feed the ribbon cable through the slit in the base.
 * Place the camera holder onto the base. 
 * Place the enclosure roof on the camera holder. 
 * Connect the ribbon cable to a Raspberry Pi.
