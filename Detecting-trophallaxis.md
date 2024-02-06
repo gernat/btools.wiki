@@ -21,7 +21,7 @@ geometry.min.distance=30 geometry.max.distance=135 geometry.max.angle.sum=104 \
 input.file=2013-07-18-13-57-25-600.jpg filtered.data.file=bcode_detections.txt
 ```
 
-This will result in a file named [`2013-07-18-13-57-25-600.txt`](trophallaxis_contacts.txt) that contains one line for each detected trophallaxis interaction in the format described on [this page](https://github.com/gernat/btools/wiki/File-formats#trophallaxis-detector). How the parameter values for this call were determined is described in the Methods [here](https://doi.org/10.1073/pnas.1713568115) and [here] (https://doi.org/10.1038/s41598-022-26825-4).
+This will result in a file named [`2013-07-18-13-57-25-600.txt`](trophallaxis_contacts.txt) that contains one line for each detected trophallaxis interaction in the format described on [this page](https://github.com/gernat/btools/wiki/File-formats#trophallaxis-detector). How the parameter values for this call were determined is described in the Methods [here](https://doi.org/10.1073/pnas.1713568115) and [here](https://doi.org/10.1038/s41598-022-26825-4).
 
 ## Hints
 Note that the trophallaxis detector expects filenames to encode the date and time when the image was captured. A valid file name has the format `yyyy-MM-dd-HH-mm-ss-SSS`, like in the example above. If you don't know what these letters mean, please [look here](https://docs.oracle.com/javase/8/docs/api/java/text/SimpleDateFormat.html). 
