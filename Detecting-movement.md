@@ -1,7 +1,7 @@
 The `movement_detector.jar` program reports the distance a bCode moved between successive images or video frames, and how much it rotated around its center. It works by processing bCode detection files and applying certain thresholds.
 
 ## Detecting locomotion
-Individuals may make small movements that are unrelated to them moving from one place to another. For example, a bee that grooms herself moves even though she�s going nowhere. The movement detector has two parameters, `min.linear.displacement` and `min.angular.displacement`, that allow it to filter out these small movements and to thus focus on movements that are likely due to actual locomotion. For example, the command
+Individuals may make small movements that are unrelated to them moving from one place to another. For example, a bee that grooms herself moves even though she's going nowhere. The movement detector has two parameters, `min.linear.displacement` and `min.angular.displacement`, that allow it to filter out these small movements and to thus focus on movements that are likely due to actual locomotion. For example, the command
 
 ```shell
 java -jar movement_detector.jar filtered.data.file=2018-08-03-09-03-18-039.txt \
@@ -14,7 +14,7 @@ results in a file named [`movements.txt`](movements.txt) in the format described
 You've probably noticed that in addition to the movement thresholds, the movement detector also needs to know at what frequency the individuals were monitored (10 frames per second) and how much real-world space a pixel in the video represents (0.034 mm). 
 
 ## Detecting small movements
-Sometimes we want to know when an individual didn't move much, as such time periods can correspond to interesting behaviors such as self-grooming, sleep, or trophallaxis. Small movements can be detected by setting the movement detector�s `max.linear.displacement` and `max.angular.displacement` parameters like so
+Sometimes we want to know when an individual didn't move much, as such time periods can correspond to interesting behaviors such as self-grooming, sleep, or trophallaxis. Small movements can be detected by setting the movement detector's `max.linear.displacement` and `max.angular.displacement` parameters like so
 
 ```shell
 java -jar movement_detector.jar filtered.data.file=2018-08-03-09-03-18-039.txt \
