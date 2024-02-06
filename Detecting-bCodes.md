@@ -28,7 +28,7 @@ Note that the bCode detector expects filenames to encode the date and time when 
 		
 To process more than one image or video file, you can create a plain text file that lists one image or video file on each line and then use this file as the `input.file`. For example, [this plain text file](input_file.txt) tells the bCode detector to first process the example image and then the example video.
 
-Before examining bCode detection results or processing them with another program, you should probably convert them to a more convenient format. For example, to convert the file that contains the bCodes detected in the [example image](2013-07-18-13-57-25-600.jpg), run
+Before examining bCode detection results or processing them with a 3rd party program, you should probably convert them to a more convenient format. For example, to convert the file that contains the bCodes detected in the [example image](2013-07-18-13-57-25-600.jpg), run
 
 ```shell
 java -jar converter.jar raw.bCode.file=2013-07-18-13-57-25-600.txt \
