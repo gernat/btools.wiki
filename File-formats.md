@@ -37,11 +37,13 @@ Each line describes one movement and consists of the following fields:
 1. rotation around bCode center in radians
 
 ## Trophallaxis detector
-Each line describes one trophallaxis detections and consists of the following fields:
+Each line describes one trophallaxis detection and consists of the following fields:
 
 1. time of detection
 1. ID of individual 1
 1. ID of individual 2
+1. probability that the individuals exchange liquid
+1. probability that individual 1 donates
 
 ## Flight activity detector
 Each line describes one entrance event and consists of the following fields:
