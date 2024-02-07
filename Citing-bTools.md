@@ -10,7 +10,7 @@ Tim Gernat, Tobias Jagla, Beryl M. Jones, Martin Middendorf, and Gene E. Robinso
 
 For the entrance monitor and the flight activity detector:
 
-_Manuscript submitted._
+Cassondra L. Vernier, Thi Lan Anh Nguyen, Tim Gernat, Amy Cash Ahmed, Zhenqing Chen, and Gene E. Robinson (2023). Gut microbes contribute to variation in foraging intensity in the honey bee, Apis mellifera. _bioRxiv_. DOI: [10.1101/2023.08.31.555606](https://doi.org/10.1101/2023.08.31.555606)
 
 For the movement detector:
 
