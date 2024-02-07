@@ -7,7 +7,7 @@ To detect egg-laying in the [example image](2013-07-18-13-57-25-600.jpg) from th
 java -jar egg-laying_detector.jar input.file=2013-07-18-13-57-25-600.jpg filtered.data.file=bcode_detections.txt
 ```
 
-This will result in a file named [`2013-07-18-13-57-25-600.txt`](egg-laying_predictions.txt) that contains one line for each bee in the format described on [this page](https://github.com/gernat/btools/wiki/File-formats#egg-laying-detector).
+This will result in a file named [`2013-07-18-13-57-25-600.txt`](egg-laying_predictions.txt) that contains for each bee one line stating how likely it is that the bee is laying an egg. The format of this file described in more detail on [this page](https://github.com/gernat/btools/wiki/File-formats#egg-laying-detector).
 
 ## Hints
 Note that the egg-laying detector expects filenames to encode the date and time when the image was captured. A valid file name has the format `yyyy-MM-dd-HH-mm-ss-SSS`, like in the example above. If you don't know what these letters mean, please [look here](https://docs.oracle.com/javase/8/docs/api/java/text/SimpleDateFormat.html). 
