@@ -16,6 +16,7 @@
 * [Movement](Detecting-movement)
 * [Flight activity](Detecting-flight-activity)
 * [Trophallaxis](Detecting-trophallaxis)
+* [Egg-laying](Detecting-egg-laying)
 
 ### Miscellaneous 
 

@@ -36,6 +36,14 @@ Each line describes one movement and consists of the following fields:
 1. distance moved in mm
 1. rotation around bCode center in radians
 
+## Flight activity detector
+Each line describes one entrance event and consists of the following fields:
+
+1. begin time 
+1. end time 
+1. ID of individual
+1. type of event
+
 ## Trophallaxis detector
 Each line describes one trophallaxis detection and consists of the following fields:
 
@@ -45,10 +53,10 @@ Each line describes one trophallaxis detection and consists of the following fie
 1. probability that the individuals exchange liquid
 1. probability that individual 1 donates
 
-## Flight activity detector
-Each line describes one entrance event and consists of the following fields:
+## Egg-laying detector
+Each line describes one egg-laying event and consists of the following fields:
 
-1. begin time 
-1. end time 
+1. time of detection
 1. ID of individual
-1. type of event
+1. probability that the individuals lays an egg
+1. probability that this detection is a true positive
