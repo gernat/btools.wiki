@@ -14,4 +14,4 @@ Cassondra L. Vernier, Thi Lan Anh Nguyen, Tim Gernat, Amy Cash Ahmed, Zhenqing C
 
 For the movement detector:
 
-_Manuscript submitted._
+_Manuscript in preparation._
