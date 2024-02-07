@@ -6,7 +6,7 @@ Tim Gernat, Vikyath D. Rao, Martin Middendorf, Harry Dankowicz, Nigel Goldenfeld
 
 For the trophallaxis and egg-laying detectors:
 
-Tim Gernat, Tobias Jagla, Beryl M. Jones, Martin Middendorf, and Gene E. Robinson (2023). Automated monitoring of honey bees with barcodes and artificial intelligence reveals two distinct social networks from a single affiliative behavior. _Scientific Reports_, 13(1), 1–10. DOI: [https://doi.org/10.1038/s41598-022-26825-4]
+Tim Gernat, Tobias Jagla, Beryl M. Jones, Martin Middendorf, and Gene E. Robinson (2023). Automated monitoring of honey bees with barcodes and artificial intelligence reveals two distinct social networks from a single affiliative behavior. _Scientific Reports_, 13(1). DOI: [10.1038/s41598-022-26825-4](https://doi.org/10.1038/s41598-022-26825-4)
 
 For the entrance monitor and the flight activity detector:
 
