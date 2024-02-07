@@ -4,8 +4,7 @@ Worker egg-laying can be detected with the `egg-laying_detector.jar` program. Th
 To detect egg-laying in the [example image](2013-07-18-13-57-25-600.jpg) from the [bCode detection page](https://github.com/gernat/btools/wiki/Detecting-bCodes), we first need to rename and index the bCode detection file for this image as described in the [trophallaxis detection tutorial](https://github.com/gernat/btools/wiki/Detecting-trophallaxis). (If you have already done this, you can skip this step.) We can then use the indexed bCode detections to predict which worker bees are in the process of laying an egg
 
 ```shell
-java -jar egg-laying_detector.jar input.file=2013-07-18-13-57-25-600.jpg \
-filtered.data.file=bcode_detections.txt
+java -jar egg-laying_detector.jar input.file=2013-07-18-13-57-25-600.jpg filtered.data.file=bcode_detections.txt
 ```
 
 This will result in a file named [`2013-07-18-13-57-25-600.txt`](egg-laying_predictions.txt) that contains one line for each bee in the format described on [this page](https://github.com/gernat/btools/wiki/File-formats#egg-laying-detector).

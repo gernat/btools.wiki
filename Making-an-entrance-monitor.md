@@ -17,9 +17,7 @@ Once the enclosure has been printed, you can assemble the entrance monitor like 
 To record video from the assembled entrance monitor, start up the Raspbery Pi and enter
 
 ```shell
-raspivid --width 1640 --height 1232 --framerate 10 --bitrate 25000000 \ 
---timeout 4000 --exposure sports --nopreview \
---output 2018-08-03-09-03-18-039.h264 
+raspivid --width 1640 --height 1232 --framerate 10 --bitrate 25000000 --timeout 4000 --exposure sports --nopreview --output 2018-08-03-09-03-18-039.h264 
 ```
 
 on the command line. This will record a 4 seconds long H.264 video stream named `2018-08-03-09-03-18-039.h264` with a resolution of 1640 px x 1232 px and a frame rate of 10 frames/s. 

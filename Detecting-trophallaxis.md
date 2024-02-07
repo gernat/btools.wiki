@@ -16,9 +16,7 @@ java -jar indexer.jar file=bcode_detections.txt
 This will create an index file named [`bcode_detections.idx`](bcode_detections.idx). We can now use the indexed bCode detections to predict which bees are engaged in trophallaxis
 
 ```shell
-java -jar trophallaxis_detector.jar distance.label.head=60 \
-geometry.min.distance=30 geometry.max.distance=135 geometry.max.angle.sum=104 \
-input.file=2013-07-18-13-57-25-600.jpg filtered.data.file=bcode_detections.txt
+java -jar trophallaxis_detector.jar distance.label.head=60 geometry.min.distance=30 geometry.max.distance=135 geometry.max.angle.sum=104 input.file=2013-07-18-13-57-25-600.jpg filtered.data.file=bcode_detections.txt
 ```
 
 This will result in a file named [`2013-07-18-13-57-25-600.txt`](trophallaxis_contacts.txt) that contains one line for each detected trophallaxis interaction in the format described on [this page](https://github.com/gernat/btools/wiki/File-formats#trophallaxis-detector). How the parameter values for this call were determined is described in the Methods [here](https://doi.org/10.1073/pnas.1713568115) and [here](https://doi.org/10.1038/s41598-022-26825-4).
