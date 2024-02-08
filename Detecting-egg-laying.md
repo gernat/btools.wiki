@@ -12,7 +12,7 @@ This will result in a file named [`2013-07-18-13-57-25-600.txt`](egg-laying_pred
 ## Hints
 Note that the egg-laying detector expects filenames to encode the date and time when the image was captured. A valid file name has the format `yyyy-MM-dd-HH-mm-ss-SSS`, like in the example above. If you don't know what these letters mean, please [look here](https://docs.oracle.com/javase/8/docs/api/java/text/SimpleDateFormat.html). 
 		
-To process more than one image, you can create a plain text file that lists one image on each line and then use this file as the `input.file`. 
+To process more than one image, you can create a plain text file that lists one image per line, and then use this file as the `input.file`. 
 
 Since the egg-laying detector reports the probability of egg-laying, users can decide how high this probability needs to be for the detection to be considered "real". An occurrence threshold of 0.5 and a true positive cutoff of 0.55 result in the detection performance reported in [our methods paper](https://doi.org/10.1038/s41598-022-26825-4).
 
