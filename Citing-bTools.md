@@ -10,7 +10,7 @@ Tim Gernat, Tobias Jagla, Beryl M. Jones, Martin Middendorf, and Gene E. Robinso
 
 __For the entrance monitor and the flight activity detector:__
 
-Cassondra L. Vernier, Thi Lan Anh Nguyen, Tim Gernat, Amy Cash Ahmed, Zhenqing Chen, and Gene E. Robinson (2023). Gut microbes contribute to variation in foraging intensity in the honey bee, Apis mellifera. _bioRxiv_. DOI: [10.1101/2023.08.31.555606](https://doi.org/10.1101/2023.08.31.555606)
+Cassondra L Vernier, Lan Anh Nguyen, Tim Gernat, Amy Cash Ahmed, Zhenqing Chen, and Gene E Robinson (2024). Gut microbiota contribute to variations in honey bee foraging intensity. _The ISME Journal_, 18(1). DOI: [10.1093/ismejo/wrae030](https://doi.org/10.1093/ismejo/wrae030).
 
 __For the movement detector:__
 
