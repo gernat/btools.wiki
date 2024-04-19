@@ -1,7 +1,7 @@
-bTools includes a ZIP archive containing the 3D model of an entrance monitor enclosure (see below). Printing this model on a 3D printer is the first step towards making an entrance monitor. 
+Each [bTools release](https://github.com/gernat/btools/releases) includes a ZIP archive containing a model of the entrance monitor enclosure below shown below. Printing this model on a 3D printer is the first step towards making an entrance monitor. 
 
 ![Entrance monitor enclosure consisting of a base (turquoise), camera holder (blue), and roof (gray)](entrance_monitor.png)  
-We have had good success printing the enclosure on a Formlabs Form 2, using Formlabs Clear Resin. Other printers and translucent materials will also work. However, as their resolution and precision might be different, you may need to slightly adjust the enclosure dimensions.
+We have had good success printing this enclosure on a Formlabs Form 2, using Formlabs Clear Resin. Other printers and translucent materials will also work. However, as their resolution and precision will likely be different, you may need to slightly adjust the enclosure dimensions.
 
 Once the enclosure has been printed, you can assemble the entrance monitor like so:
 
@@ -33,4 +33,4 @@ The [bCode detector](Detecting-bCodes) is able to read H.264 streams, but some v
   
 If you want to detect hive exits and returns with the [flight activity detector](Detecting-flight-activity), you will need to use the same video resolution and frame rate as in the example above, as these are what this detector has been trained with. 
 
-The cylindrical connector at the back of the base was designed to fit our hive entrances. If your hive entrance has a different shape, you can either modify it to fit the connector or edit the 3D model of the enclosure.    
+The cylindrical connector at the back of the base was designed to fit our hive entrances. If your hive entrance has a different shape, you will need to either modify it to fit the connector or to edit the 3D model of the enclosure.    
