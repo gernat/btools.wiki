@@ -1,7 +1,7 @@
-Each [bTools release](https://github.com/gernat/btools/releases) includes a ZIP archive containing a model of the entrance monitor enclosure below shown below. Printing this model on a 3D printer is the first step towards making an entrance monitor. 
+Each [bTools release](https://github.com/gernat/btools/releases) includes a ZIP archive containing a model of the entrance monitor enclosure shown below. Printing this model on a 3D printer is the first step towards making an entrance monitor. 
 
 ![Entrance monitor enclosure consisting of a base (turquoise), camera holder (blue), and roof (gray)](entrance_monitor.png)  
-We have had good success printing this enclosure on a Formlabs Form 2, using Formlabs Clear Resin. Other printers and translucent materials will also work. However, as their resolution and precision will likely be different, you may need to slightly adjust the enclosure dimensions.
+We have had good success printing the enclosure on a Formlabs Form 2, using Formlabs Clear Resin. Other printers and translucent materials will also work. However, as their resolution and precision will likely be different, you may need to slightly adjust the enclosure dimensions.
 
 Once the enclosure has been printed, you can assemble the entrance monitor like so:
 
@@ -11,7 +11,7 @@ Once the enclosure has been printed, you can assemble the entrance monitor like 
 * Feed the ribbon cable through the slits in the camera holder.
 * Feed the ribbon cable through the slit in the base.
 * Place the camera holder onto the base. 
-* Place the roof (gray) on the camera holder. 
+* Put the roof of the enclosure (gray) on the camera holder. 
 * Connect the ribbon cable to a Raspberry Pi.
 
 To record video from the assembled entrance monitor, start up the Raspbery Pi and enter
