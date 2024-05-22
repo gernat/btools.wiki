@@ -1,9 +1,6 @@
 ### Getting started
 
 * [Setup](Setup)
-* [Usage](Usage)
-* [File formats](File-formats)
-* [Note](Note)
 
 ### Making things
 * [bCodes](Making-bCodes)
@@ -20,5 +17,6 @@
 
 ### Miscellaneous 
 
+* [File formats](File-formats)
 * [Citing bTools](Citing-bTools)
 * [Funding](Funding)
