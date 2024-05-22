@@ -1,6 +1,10 @@
 Making bCodes involves creating bCode images with the `bcode_maker.jar` program, printing them, and then cutting the printed bCodes out. 
 
-The size of the printed bCodes depends on the `bcode_maker.jar` parameter settings and the resolution of your printer. The formula for calculating the bCode side length in mm is `(square.side.length * 12 + padding * 2) / printer.resolution * 25.4`. `square.side.length` and `padding` are `bcode_maker.jar` parameters that you can set to suit your needs. The value of `printer.resolution` depends on your printer. 
+## Creating printable bCodes
+
+The size of the printed bCodes depends on the `bcode_maker.jar` parameter settings and the resolution of your printer. The formula for calculating the bCode side length in mm is `(square.side.length * 12 + padding * 2) / printer.resolution * 25.4`.
+
+`square.side.length` and `padding` are `bcode_maker.jar` parameters that you can set to suit your needs. The former determines how big the features on the bCode are while the latter adds extra white space around each bCode. The unit of both parameters is printer dots. The value of `printer.resolution` depends on your printer and needs to specified in dots per inch (dpi). 
 
 For example, if your printer has a resolution of 800 dpi and you use a `square.side.length` of 5 pixels and a `padding` of 2 pixels, your bCodes will have a side length of 2.032 mm. To make such bCodes, run
 
