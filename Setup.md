@@ -14,4 +14,4 @@ Invoking a bTools program without any parameters will display a list of the prog
 ## Assumptions 
 The following tutorials assume that any bTools programs and files you want to use are in the current [working directory](https://en.wikipedia.org/wiki/Working_directory). If this isn't the case, you will need to use [absolute paths] (https://en.wikipedia.org/wiki/Path_%28computing%29#Absolute_and_relative_paths).
 
-If you have trouble getting started, please feel free to [contact us](gernat@illinois.edu). We are here to help.
+If you have trouble getting started, please feel free to [contact us](mailto:gernat@illinois.edu). We are here to help.
