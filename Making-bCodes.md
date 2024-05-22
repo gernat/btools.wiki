@@ -13,3 +13,9 @@ java -jar bcode_maker.jar square.side.length=5 padding=2 bcode.file=bcodes.png
 ```
 
 This will create an image named [bcodes.png](bcodes.png). Printing this image on the aforementioned printer will result in a sheet of bCodes of the expected size, which can be cut out and attached to bees, ants, or other small insects.
+
+## Hints
+
+Before printing, it's a good idea to check if the generated bCodes image fits on a printer page. If not, you will need to use an image manipulation program to split the image into multiple parts, and to then print each part individually.
+
+We've had reasonably good success cutting bCodes with scissors. However, a steel ruler and razor blade are usually more precise and recommended for small bCodes.
