@@ -1,6 +1,4 @@
-Detections are stored as a [comma-separated values file](https://en.wikipedia.org/wiki/Comma-separated_values), i.e. a text file that uses a comma to separate values. Each line corresponds to one detection. There is no header.
-
-Time fields use the [Unix time format](https://en.wikipedia.org/wiki/Unix_time) with millisecond precision.
+All bTools programs store their detections as a [comma-separated values file](https://en.wikipedia.org/wiki/Comma-separated_values), i.e. a text file that uses a comma to separate values. Detection files have no header, each line corresponds to one detection, and all time fields use the [Unix time format](https://en.wikipedia.org/wiki/Unix_time) with millisecond precision.
 
 ## bCode detector
 Each line describes one raw bCode detection and consists of the following fields:
