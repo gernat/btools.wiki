@@ -5,11 +5,9 @@ bTools require the Java Runtime Environment version 17 or higher. On many comput
 Installing bTools is simple. Just download the [latest bTools release](https://github.com/gernat/btools/releases/latest), extract the downloaded archive to a folder on your hard drive, and you are ready to go.
 
 ## Usage
-bTools programs are invoked on the command line. A typical invocation consists of a call to the Java interpreter, followed by the name of the bTools program you want to run, followed by a series of assignments of values to parameters. 
+bTools programs need to be run on the command line by first calling the Java interpreter and then specifying the name of the program. Running a bTools program without any parameters will display a list of its parameters and a brief description of each. Parameters have no default values, so all parameters except the `show.credits` parameter need to be set explicitly.
 
-Parameters have no default values, so for each invocation all parameters except the `show.credits` parameter need to be set.
-
-Invoking a bTools program without any parameters will display a list of the program's parameters and a brief description of each parameter.
+For detailed examples, please see the tutorials referenced in the side bar.
 
 ## Assumptions 
 The following tutorials assume that any bTools programs and files you want to use are in the current [working directory](https://en.wikipedia.org/wiki/Working_directory). If this isn't the case, you will need to use [absolute paths](<https://en.wikipedia.org/wiki/Path_(computing)#Absolute_and_relative_paths>).
