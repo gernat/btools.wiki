@@ -10,6 +10,6 @@ bTools programs need to be run on the command line by first calling the Java int
 For detailed examples, please see the tutorials referenced in the side bar.
 
 ## Assumptions 
-The following tutorials assume that any bTools programs and files you want to use are in the current [working directory](https://en.wikipedia.org/wiki/Working_directory). If this isn't the case, you will need to use [absolute paths](<https://en.wikipedia.org/wiki/Path_(computing)#Absolute_and_relative_paths>).
+Our tutorials assume that any bTools programs and files you want to use are in the current [working directory](https://en.wikipedia.org/wiki/Working_directory). If this isn't the case, you will need to use [absolute paths](<https://en.wikipedia.org/wiki/Path_(computing)#Absolute_and_relative_paths>).
 
 If you have trouble getting started, please feel free to [contact us](mailto:gernat@illinois.edu). We are here to help.
