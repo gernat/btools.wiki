@@ -20,4 +20,4 @@ This will create an image named [bcodes.png](bcodes.png). Printing this image on
 
 Before printing, it's a good idea to check if the generated bCodes image fits on a printer page. If not, you will need to split the image into multiple parts and then print each part individually.
 
-We've had reasonably good success cutting bCodes with scissors. However, a steel ruler and razor blade are usually more precise and recommended for small bCodes.
+We've had reasonably good success cutting bCodes with scissors. However, a steel ruler and razor blade are usually more precise and are recommended for small bCodes.
