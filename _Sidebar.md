@@ -1,6 +1,7 @@
 ### Getting started
 
 * [Setup](Setup)
+* [Usage](Usage)
 
 ### Making things
 * [bCodes](Making-bCodes)
