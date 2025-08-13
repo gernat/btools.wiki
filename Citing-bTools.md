@@ -1,6 +1,6 @@
 If you use bTools in a scientific publication, please cite the following papers.
 
-__For bCode-based identification:__
+__For barcode-based identification and tracking:__
 
 Tim Gernat, Vikyath D. Rao, Martin Middendorf, Harry Dankowicz, Nigel Goldenfeld, and Gene E. Robinson (2018). Automated monitoring of behavior reveals bursty interaction patterns and rapid spreading dynamics in honey bee social networks. _Proceedings of the National Academy of Sciences of the United States of America_, 115(7). DOI: [10.1073/pnas.1713568115](https://doi.org/10.1073/pnas.1713568115).
 
