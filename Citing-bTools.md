@@ -14,4 +14,4 @@ Vernier, C.L., Nguyen, L.A., Gernat, T., Cash-Ahmed, C.A., Chen, Z., and Robinso
 
 __For the movement detector:__
 
-Traniello, I.M., Avalos, A., Gachomba, M.J.M., Gernat, T., Chen, Z., Cash-Ahmed, A.C., Hamilton, A.R., Cook, J.L., and Robinson, G.E. Genetic variation influences food-sharing sociability in honey bees. _PLoS Biology_, 23(9): e3003367.
+Traniello, I.M., Avalos, A., Gachomba, M.J.M., Gernat, T., Chen, Z., Cash-Ahmed, A.C., Hamilton, A.R., Cook, J.L., and Robinson, G.E. (2025). Genetic variation influences food-sharing sociability in honey bees. _PLoS Biology_, 23(9): e3003367.
