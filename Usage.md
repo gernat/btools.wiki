@@ -1,3 +1,9 @@
-bTools can be run on the command line by first calling the Java interpreter and then specifying the name of a bTools program. Running a bTools program without any parameters will display a list of its parameters and a brief description of each. Parameters have no default values, so all parameters except `show.credits` need to be set explicitly.
+bTools apps are shipped as JAR files. These files need to be run inside a terminal by first calling the Java interpreter and then specifying the name of a bTools app like so 
 
-For examples, please see the "Identifying individuals" and "Detecting behavior" tutorials referenced in the side bar.
+```shell
+java -jar NAME_OF_BTOOLS_APP.JAR
+```
+
+Running a bTools app without any parameters will display a list of its parameters and a brief description of each. Parameters have no default values, so all parameters except the `show.credits` parameter need to be set explicitly.
+
+For specific examples, please see the "Identifying individuals" and "Detecting behavior" tutorials referenced in the side bar.
