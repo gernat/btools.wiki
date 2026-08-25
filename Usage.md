@@ -6,4 +6,4 @@ java -jar BTOOLS_DIRECTORY/NAME_OF_BTOOLS_APP.JAR
 
 Running a bTools app without any parameters will display a list of its parameters and a brief description of each. Parameters have no default values, so all parameters except the `show.credits` parameter need to be set explicitly.
 
-For specific examples, please see the "Identifying individuals" and "Detecting behavior" tutorials referenced in the side bar.
+For specific examples, please see the "Making things", "Identifying individuals" and "Detecting behavior" tutorials referenced in the side bar.
