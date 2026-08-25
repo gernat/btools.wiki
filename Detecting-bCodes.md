@@ -1,6 +1,6 @@
 ## In images
 
-Lets begin by downloading an [example image](2013-07-18-13-57-25-600.jpg) that shows a lot of bees with a bCode attached to their thorax. Once the download has completed, we need to decide which parameter values to use when detecting the bCodes.
+Lets begin by downloading an [example image](2013-07-18-13-57-25-600.jpg) that shows a lot of bees with a bCode attached to their thorax. Once the download has completed, we need to decide which parameter values to use.
 
 The bCodes in the example image are small and therefore difficult to detect. To improve their detection rate, we will use the `scaling.factor` parameter to magnify the image, and the `sharpening.sigma` and `sharpening.amount` parameters to sharpen it. To account for uneven lighting, we use the `min.intensity.threshold`, `max.intensity.threshold`, and `intensity.step.size` parameters to integrate bCode detections across 8 equally spaced brightness thresholds between 40 and 110. Finally, we use the `min.template.conservation` parameter to tell the bCode detector to only report a bCode if at least 85% of its template are preserved, and we set the `conserve.margin` parameter to 0 exclude the bCode border from this estimate. 
 
