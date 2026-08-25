@@ -10,7 +10,7 @@ Putting it all together, the complete commmand line for detecting bCodes in the 
 java -jar bcode_detector.jar scaling.factor=1.2 sharpening.sigma=1.6 sharpening.amount=0.9 min.intensity.threshold=40 max.intensity.threshold=110 intensity.step.size=10 min.template.conservation=0.85 conserve.margin=0 input.file=2013-07-18-13-57-25-600.jpg
 ```
 
-Running this command line will result in a file named [`2013-07-18-13-57-25-600.txt`](2013-07-18-13-57-25-600.txt) that contains raw bCode detections in the format described [here](https://github.com/gernat/btools/wiki/File-formats#bcode-detector). For converting these raw detections to a more user-friendly format, please see the [Hints](https://github.com/gernat/btools/wiki/Detecting-bCodes#hints). 
+Running this command line will result in a file named [`2013-07-18-13-57-25-600.txt`](2013-07-18-13-57-25-600.txt) that contains raw bCode detections in the format described [here](https://github.com/gernat/btools/wiki/File-formats#bcode-detector). For converting these raw detections to a more user-friendly format, please see the [hints](https://github.com/gernat/btools/wiki/Detecting-bCodes#hints) at the bottom of this page. 
 
 ## In videos
 
